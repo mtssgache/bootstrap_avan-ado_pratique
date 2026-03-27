@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pontos turísticos São Paulo</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+</head>
+<body>
+
+    <section class="container mt-4">
+        <div id="carousel-img" class="carousel carousel-fade slide" data-bs-ride="carousel">
+            
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel-img" class="active" data-bs-slide-to="0"></button>
+                <button type="button" data-bs-target="#carousel-img" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carousel-img" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div data-bs-interval="2000" class="carousel-item active">
+                    <img class="d-block w-100" src="https://blog.blablacar.com.br/wp-content/uploads/2025/04/catedral-da-se-sp.webp">
+                </div>
+                <div data-bs-interval="2000" class="carousel-item">
+                    <img class="d-block w-100" src="https://blog.blablacar.com.br/wp-content/uploads/2024/04/av-paulista-sao-paulo-sp.webp">
+                </div>
+                <div data-bs-interval="2000" class="carousel-item">
+                    <img class="d-block w-100" src="https://blog.blablacar.com.br/wp-content/uploads/2024/04/parque-ibirapuera-sao-paulo-sp.webp">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel-img" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel-img" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <section class="container mt-5">
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://blog.blablacar.com.br/wp-content/uploads/2024/04/av-paulista-sao-paulo-sp.webp" 
+                        class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Avenida Paulista</h5>
+                        <p class="card-text">
+                            Um dos principais centros culturais e financeiros de São Paulo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://blog.blablacar.com.br/wp-content/uploads/2024/04/parque-ibirapuera-sao-paulo-sp.webp" 
+                        class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Parque Ibirapuera</h5>
+                        <p class="card-text">
+                            Um dos maiores parques urbanos da América Latina.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="https://blog.blablacar.com.br/wp-content/uploads/2025/04/catedral-da-se-sp.webp" 
+                        class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Catedral da Sé</h5>
+                        <p class="card-text">
+                            Uma das maiores igrejas neogóticas do mundo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
